@@ -1,0 +1,3 @@
+-structura
+-secificatii
+-cum rulezi
